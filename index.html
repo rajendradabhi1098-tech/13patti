@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#07152b">
+<title>13 Patti Bhukhara By Rajendra Dabhi</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#07152b}iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0}</style>
+<iframe id="g" src="game.html" allow="clipboard-write; fullscreen"></iframe>
+<script>
+const g=document.getElementById('g');
+function fit(){
+ const port=innerHeight>innerWidth,w=port?innerHeight:innerWidth,h=port?innerWidth:innerHeight;
+ const s=Math.min(w/800,h/400);
+ g.style.width=w/s+'px';g.style.height=h/s+'px';
+ g.style.transform=(port?'translateX('+innerWidth+'px) rotate(90deg) ':'')+'scale('+s+')';
+}
+addEventListener('resize',fit);fit();
+</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>

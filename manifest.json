@@ -1,0 +1,31 @@
+{
+ "id": "./",
+ "name": "13 Patti Bhukhara By Rajendra Dabhi",
+ "short_name": "13 Patti",
+ "description": "13 Patti Bhukhara - rummy-style card game. No real-money betting.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "landscape",
+ "lang": "hi-Latn",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "background_color": "#07152b",
+ "theme_color": "#07152b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
